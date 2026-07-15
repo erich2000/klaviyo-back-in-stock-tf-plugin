@@ -1,0 +1,12 @@
+{
+  "name": "klaviyo-back-in-stock",
+  "version": "0.1.0",
+  "kind": "integration",
+  "coreApi": "^1.0.0",
+  "description": "Klaviyo Back-in-Stock signup on Shopify product pages — covers the in-page embedded form pattern (klaviyo-form-XXXXXX div) and the native BIS trigger pattern (klaviyo-bis-trigger), out-of-stock gating, product tag scoping, and variant availability handling. Use when a task involves letting customers sign up to be notified when a product or variant restocks via Klaviyo. BACK-IN-STOCK ONLY — do not engage for general Klaviyo signup forms, popups, email/SMS campaigns, flow configuration, reviews, or event tracking.",
+  "dependsOn": ["theme"],
+  "storeSettings": ["klaviyo_bis_form_id"],
+  "provides": {
+    "knowledge": "knowledge/"
+  }
+}
